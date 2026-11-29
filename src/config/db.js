@@ -11,7 +11,7 @@ const useSsl =
 const pool = new Pool({
   connectionString,
   ssl: useSsl ? { rejectUnauthorized: false } : false,
-  // Neon free tier takes a couple seconds to wake up after idle
+  // Some seconds to wake up the database
   connectionTimeoutMillis: 10000,
 });
 
